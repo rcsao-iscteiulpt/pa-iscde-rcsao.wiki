@@ -10,6 +10,8 @@ Additionally there's a "Reset All Filters" button which clears all apllied filte
 
 When an item of a Table is doubleclicked, it'll open the respective file in the Editor and highlight the clicked object's position.
 
+![imagem](https://user-images.githubusercontent.com/32704209/50741380-6246a480-11f4-11e9-97df-1a62542b7004.png)
+
 
 
 
