@@ -10,7 +10,7 @@ Additionally there's a "Reset All Filters" button which clears all apllied filte
 
 When an item of a Table is doubleclicked, it'll open the respective file in the Editor and highlight the clicked object's position.
 
-![imagem](https://user-images.githubusercontent.com/32704209/50813438-459e8f80-130e-11e9-8fea-dae8623cd4fd.png)
+![imagem](https://user-images.githubusercontent.com/32704209/50813551-acbc4400-130e-11e9-80f1-db9cfed26dfb.png)
 
 This component also provides extension point utilities:
 
@@ -18,7 +18,7 @@ This component also provides extension point utilities:
 
  -The action resulting from a doubleclick on a table can be modified if the extension desires it.
 
- -The extension can modify the already existing filtering condition with other ones more appropriate for the extension's objective. The overwrite of the condition can be done by checking the button "Extension Filter". 
+ -The extension can modify the already existing filtering condition with other ones more appropriate for the extension's objective. The overwrite of the existing conditions can be done by checking the button "Extension Filter". 
 
 
 
